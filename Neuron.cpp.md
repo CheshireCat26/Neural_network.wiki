@@ -1,3 +1,4 @@
+```cpp
 #include "Neuron.h"
 #include <cmath>
 #include <stdexcept>
@@ -56,3 +57,4 @@ Neuron::Dendrite &Neuron::get_dendrite_ref(int ind) {
         throw runtime_error("Neuron::Dendrite &Neuron::get_dendrite_ref(): out of dendrites");
     return dendrite[ind];
 }
+```
